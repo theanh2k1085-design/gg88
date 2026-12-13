@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090d14">
+<title>Lucky Lounge — Offline Arcade V2</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app">
+<header class="topbar">
+  <button class="brand" id="homeBtn"><span class="brand-symbol">✦</span><span><b>LUCKY<span>LOUNGE</span></b><small>OFFLINE ARCADE</small></span></button>
+  <div class="top-center"><span class="live-dot"></span> PHÒNG CHƠI NGOẠI TUYẾN <i>•</i> <span id="clock">--:--</span></div>
+  <div class="top-right"><div class="wallet"><small>SỐ DƯ DEMO</small><b id="balance">500.000 đ</b></div><button class="user-chip" id="profileBtn"><span>♙</span><b id="userName">Khách</b></button></div>
+</header>
+<div class="ticker"><span>✦ LUCKY LOUNGE</span><span>Chơi vui cùng bạn bè ảo</span><span>✦ 500.000 điểm khởi đầu</span><span>✦ 100% OFFLINE</span></div>
+<main>
+<section class="hero">
+  <div class="hero-copy"><div class="kicker">WELCOME TO THE LOUNGE</div><h1>MAY MẮN<br><em>GÕ CỬA</em></h1><p>Chọn trò chơi yêu thích, thử vận may và so tài cùng dàn bot trong phòng chơi riêng của bạn.</p><div class="hero-actions"><button class="gold-btn" id="featuredPlay">CHƠI NGAY <span>→</span></button><span class="hero-note">Không cần tài khoản · Không cần Internet</span></div></div>
+  <div class="hero-art"><div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="hero-chip">♠</div><div class="hero-card card-one">A<span>♦</span></div><div class="hero-card card-two">K<span>♠</span></div><div class="hero-crown">♛</div><div class="hero-caption">YOUR PRIVATE<br><b>GAME ROOM</b></div></div>
+  <div class="hero-bottom"><span>01 / 10+ GAMES</span><span>DEMO CREDITS ONLY</span></div>
+</section>
+<section class="stats">
+  <div><small>TRÒ CHƠI</small><b>10</b><span>Mini games</span></div><div><small>BOT TRONG PHÒNG</small><b id="botCount">12</b><span>Đang hoạt động</span></div><div><small>CHẾ ĐỘ</small><b>OFFLINE</b><span>Chơi một mình</span></div><div><small>ĐIỂM KHỞI TẠO</small><b>500K</b><span>Điểm ảo</span></div>
+</section>
+<div class="section-bar"><div><div class="kicker">EXPLORE THE LOUNGE</div><h2>Trò chơi <em>nổi bật</em></h2></div><div class="filters" id="filters"><button class="filter active" data-filter="all">Tất cả</button><button class="filter" data-filter="luck">May mắn</button><button class="filter" data-filter="cards">Bài lá</button><button class="filter" data-filter="arcade">Mini game</button></div></div>
+<section class="game-grid" id="gameGrid">
+  <button class="game-tile featured" data-game="slots" data-category="luck"><span class="tile-badge">PHỔ BIẾN</span><span class="tile-art art-slots">🎰</span><span class="tile-info"><b>Lucky Slots</b><small>Máy kéo may mắn</small></span><span class="tile-arrow">↗</span></button>
+  <button class="game-tile" data-game="roulette" data-category="luck"><span class="tile-art art-roulette">🎯</span><span class="tile-info"><b>Roulette</b><small>Vòng quay số</small></span><span class="tile-arrow">↗</span></button>
+  <button class="game-tile" data-game="dice" data-category="luck"><span class="tile-art art-dice">🎲</span><span class="tile-info"><b>Tài / Xỉu</b><small>Ba viên xúc xắc</small></span><span class="tile-arrow">↗</span></button>
+  <button class="game-tile" data-game="blackjack" data-category="cards"><span class="tile-art art-cards">🂡</span><span class="tile-info"><b>Blackjack</b><small>Xì dách 21 điểm</small></span><span class="tile-arrow">↗</span></button>
+  <button class="game-tile" data-game="baccarat" data-category="cards"><span class="tile-art art-baccarat">♦</span><span class="tile-info"><b>Baccarat</b><small>Player / Banker</small></span><span class="tile-arrow">↗</span></button>
+  <button class="game-tile" data-game="coin" data-category="arcade"><span class="tile-art art-coin">🪙</span><span class="tile-info"><b>Coin Flip</b><small>Tung đồng xu</small></span><span class="tile-arrow">↗</span></button>
+  <button class="game-tile" data-game="mines" data-category="arcade"><span class="tile-art art-mines">💣</span><span class="tile-info"><b>Mines</b><small>Tìm ô an toàn</small></span><span class="tile-arrow">↗</span></button>
+  <button class="game-tile" data-game="plinko" data-category="arcade"><span class="tile-art art-plinko">🔻</span><span class="tile-info"><b>Plinko</b><small>Thả bóng rơi</small></span><span class="tile-arrow">↗</span></button>
+  <button class="game-tile" data-game="wheel" data-category="luck"><span class="tile-art art-wheel">🎡</span><span class="tile-info"><b>Lucky Wheel</b><small>Vòng quay thưởng</small></span><span class="tile-arrow">↗</span></button>
+  <button class="game-tile" data-game="hilo" data-category="cards"><span class="tile-art art-hilo">♥</span><span class="tile-info"><b>Hi-Lo</b><small>Cao hơn hay thấp hơn</small></span><span class="tile-arrow">↗</span></button>
+</section>
+<section class="play-section" id="playSection">
+ <div class="play-main panel">
+  <div class="play-heading"><div><div class="kicker" id="gameCode">GAME 01 / LUCKY SLOTS</div><h2 id="gameTitle">Lucky Slots</h2></div><span class="table-tag">PRIVATE TABLE <i>●</i></span></div>
+  <div class="game-stage" id="gameStage"></div>
+  <div class="play-controls"><div class="bet-control"><label for="bet">MỨC ĐIỂM CHƠI</label><div class="bet-input"><button id="betMinus">−</button><input id="bet" type="number" min="1000" max="1000000" step="1000" value="10000"><button id="betPlus">+</button></div><div class="quick-bets"><button data-bet="5000">5K</button><button data-bet="10000">10K</button><button data-bet="25000">25K</button><button data-bet="50000">50K</button><button data-bet="100000">100K</button></div></div><div class="action-area" id="actionArea"><button class="gold-btn play-btn" id="playBtn">CHƠI NGAY <span>→</span></button><p id="gameMessage" aria-live="polite">Chọn mức điểm và bắt đầu lượt chơi.</p></div></div>
+ </div>
+ <aside class="right-rail">
+  <div class="panel bot-panel"><div class="rail-heading"><div><div class="kicker">LOUNGE MEMBERS</div><h3>Người chơi trong phòng</h3></div><span class="online-label">● ONLINE</span></div><div id="botList" class="bot-list"></div><button class="outline-btn" id="moreBots">Xem tất cả bot <span>＋</span></button></div>
+  <div class="panel leaderboard"><div class="rail-heading"><div><div class="kicker">TOP PLAYERS</div><h3>Bảng xếp hạng</h3></div><span class="rank-icon">♛</span></div><div id="leaderboard"></div></div>
+  <div class="panel history"><div class="rail-heading"><div><div class="kicker">RECENT ROUNDS</div><h3>Lịch sử của bạn</h3></div><button class="clear-btn" id="clearHistory">Xóa</button></div><div id="historyList" class="history-list"><p class="muted">Chưa có lượt chơi.</p></div></div>
+ </aside>
+</section>
+<section class="bottom-info"><div><span class="info-icon">✦</span><div><b>Chơi giải trí ngoại tuyến</b><p>Toàn bộ trò chơi và bot được mô phỏng ngay trên thiết bị.</p></div></div><div><span class="info-icon">◈</span><div><b>Dữ liệu lưu tại máy</b><p>Tên, điểm và lịch sử nằm trong bộ nhớ trình duyệt của bạn.</p></div></div><div><span class="info-icon">♧</span><div><b>Không giao dịch thật</b><p>Điểm demo không thể nạp, rút, chuyển hoặc quy đổi.</p></div></div></section>
+<footer>LUCKY LOUNGE V2 <span>•</span> OFFLINE ARCADE <span>•</span> ALL CREDITS ARE VIRTUAL</footer>
+</main>
+</div>
+<dialog id="nameDialog"><form id="nameForm" method="dialog"><div class="kicker">PLAYER PROFILE</div><h2>Chào mừng đến Lounge</h2><p>Nhập tên hiển thị để bắt đầu. Không cần tài khoản hoặc mật khẩu.</p><input id="nameInput" maxlength="18" placeholder="Tên của bạn" required><div class="modal-actions"><button class="ghost-btn" value="cancel">Để sau</button><button class="gold-btn" id="saveName" value="save">Vào phòng chơi →</button></div></form></dialog>
+<script src="app.js"></script>
+</body></html>
